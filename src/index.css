@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-primary: #ea580c; /* Orange Accent */
+  --color-brand-emerald: #10b981; /* Emerald Success */
+  --color-brand-dark: #0F1115; /* Base Dark */
+  --color-brand-card: #16191F; /* Card Dark */
+  --color-brand-sidebar: #121418; /* Sidebar Dark */
+  --color-brand-border: #1e293b; /* Dark slate border */
+}
+
+/* Base Body Style setting */
+body {
+  background-color: #0F1115;
+  color: #cbd5e1; /* slate-300 */
+}
+
+/* Custom scrollbar styling for slick panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.15);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.3);
+}
+

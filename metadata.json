@@ -1,0 +1,6 @@
+{
+  "name": "FN Pulse Orchestrator",
+  "description": "Centralized SEO Content Management and Autonomous AI Agent Orchestrator for fnpulse.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
